@@ -63,3 +63,9 @@ jobs:
         with:
           name: Qiz-Storage-Fix-APK
           path: app/build/outputs/apk/debug/app-debug.apk
+      - name: Check repo layout
+        run: |
+          pwd
+          git status
+          ls -la
+          find . -maxdepth 4 -iname "*settings*" -o -iname "*gradle*"
